@@ -1,0 +1,396 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 909.5" width="940" height="909.5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-label="Every announced new Channel Tunnel rail service, 1989 to 2026, plotted from the year it was announced to the year it was promised for.">
+<rect width="940" height="909.5" fill="#fcfcfb"/>
+<text x="232" y="24" font-size="14" font-weight="600" fill="#0b0b0b">Announced &#8594; promised: 45 cross-Channel rail promises, 1989&#8211;2026</text>
+<line x1="232" y1="41" x2="252" y2="41" stroke="#d03b3b" stroke-width="2.5"/>
+<circle cx="232" cy="41" r="3" fill="#d03b3b"/>
+<text x="259" y="45" font-size="11" fill="#52514e">Never ran (or abandoned)</text>
+<line x1="412.4" y1="41" x2="432.4" y2="41" stroke="#0ca30c" stroke-width="2.5"/>
+<circle cx="412.4" cy="41" r="3" fill="#0ca30c"/>
+<text x="439.4" y="45" font-size="11" fill="#52514e">Eventually ran, late</text>
+<line x1="568.4" y1="41" x2="588.4" y2="41" stroke="#52514e" stroke-width="2.5"/>
+<circle cx="568.4" cy="41" r="3" fill="#52514e"/>
+<text x="595.4" y="45" font-size="11" fill="#52514e">Still in the future</text>
+<line x1="260.3" y1="60" x2="260.3" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="260.3" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">1990</text>
+<line x1="331.2" y1="60" x2="331.2" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="331.2" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">1995</text>
+<line x1="402.0" y1="60" x2="402.0" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="402.0" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">2000</text>
+<line x1="472.8" y1="60" x2="472.8" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="472.8" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">2005</text>
+<line x1="543.7" y1="60" x2="543.7" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="543.7" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">2010</text>
+<line x1="614.5" y1="60" x2="614.5" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="614.5" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">2015</text>
+<line x1="685.3" y1="60" x2="685.3" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="685.3" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">2020</text>
+<line x1="756.2" y1="60" x2="756.2" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="756.2" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">2025</text>
+<line x1="827.0" y1="60" x2="827.0" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="827.0" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">2030</text>
+<line x1="897.8" y1="60" x2="897.8" y2="861.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="897.8" y="877.5" font-size="10.5" fill="#898781" text-anchor="middle">2035</text>
+<line x1="232" y1="861.5" x2="912" y2="861.5" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="779.1" y1="54" x2="779.1" y2="861.5" stroke="#0b0b0b" stroke-width="1" stroke-dasharray="3 3" opacity="0.55"/>
+<text x="775.1" y="50" font-size="10.5" fill="#52514e" text-anchor="end">today</text>
+<line x1="232" y1="76.8" x2="912" y2="76.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>1989-12 — British Rail / UK Government: Section 40 plan: regional through services and 6 Mt/yr of freight from day one — promised 1993 (tunnel opening)</title>
+<line x1="258.9" y1="76.8" x2="302.8" y2="76.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="258.9" cy="76.8" r="3.4" fill="#d03b3b"/>
+<rect x="299.7" y="73.7" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="80.3" font-size="10.5" fill="#898781">1989</text>
+<text x="44" y="80.3" font-size="10.5" fill="#52514e">British Rail</text>
+<line x1="232" y1="94.2" x2="912" y2="94.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>1991-12 — European Passenger Services: Regional Eurostar: 7 x 14-car &quot;North of London&quot; sets, £180m — promised 1996</title>
+<line x1="287.3" y1="94.2" x2="345.3" y2="94.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="287.3" cy="94.2" r="3.4" fill="#d03b3b"/>
+<rect x="342.2" y="91.10000000000001" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="97.8" font-size="10.5" fill="#898781">1991</text>
+<text x="44" y="97.8" font-size="10.5" fill="#52514e">European Passenger Services</text>
+<line x1="232" y1="111.8" x2="912" y2="111.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>1992-06 — European Night Services (BR/SNCF/DB/NS): Nightstar sleepers: London, Glasgow, Plymouth, Swansea to Amsterdam, Cologne, Dortmund, Frankfurt, Paris. 139 carriages ordered — promised 1995</title>
+<line x1="295.8" y1="111.8" x2="331.2" y2="111.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="295.8" cy="111.8" r="3.4" fill="#d03b3b"/>
+<rect x="328.09999999999997" y="108.7" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="115.3" font-size="10.5" fill="#898781">1992</text>
+<text x="44" y="115.3" font-size="10.5" fill="#52514e">European Night Services</text>
+<line x1="232" y1="129.2" x2="912" y2="129.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>1994-10 — Department of Transport: Secretary of State instructs Railtrack to have infrastructure ready for regional continental services — promised early 1996</title>
+<line x1="328.3" y1="129.2" x2="345.3" y2="129.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="328.3" cy="129.2" r="3.4" fill="#d03b3b"/>
+<rect x="342.2" y="126.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="132.8" font-size="10.5" fill="#898781">1994</text>
+<text x="44" y="132.8" font-size="10.5" fill="#52514e">Department of Transport</text>
+<line x1="232" y1="146.8" x2="912" y2="146.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>1998-06 — ICRR consortium / John Prescott: Direct Heathrow Airport to Paris Eurostar — promised 2001</title>
+<line x1="380.8" y1="146.8" x2="416.2" y2="146.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="380.8" cy="146.8" r="3.4" fill="#d03b3b"/>
+<rect x="413.09999999999997" y="143.70000000000002" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="150.3" font-size="10.5" fill="#898781">1998</text>
+<text x="44" y="150.3" font-size="10.5" fill="#52514e">ICRR consortium</text>
+<line x1="232" y1="164.2" x2="912" y2="164.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>1999-01 — Virgin Rail Group: Offers to run Regional Eurostar at its own risk from Glasgow and Manchester — promised within 6 months</title>
+<line x1="387.8" y1="164.2" x2="394.9" y2="164.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="387.8" cy="164.2" r="3.4" fill="#d03b3b"/>
+<rect x="391.79999999999995" y="161.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="167.8" font-size="10.5" fill="#898781">1999</text>
+<text x="44" y="167.8" font-size="10.5" fill="#52514e">Virgin Rail Group</text>
+<line x1="232" y1="181.8" x2="912" y2="181.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2001-07 — LCR / CTRL: Stratford International built as an international station for regional Eurostar — promised 2007</title>
+<line x1="423.2" y1="181.8" x2="501.2" y2="181.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="423.2" cy="181.8" r="3.4" fill="#d03b3b"/>
+<rect x="498.09999999999997" y="178.70000000000002" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="185.3" font-size="10.5" fill="#898781">2001</text>
+<text x="44" y="185.3" font-size="10.5" fill="#52514e">LCR</text>
+<line x1="232" y1="199.2" x2="912" y2="199.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2005-06 — UK Government / EWS: £42m state aid for Channel Tunnel freight, minimum 250 trains a year — promised 2005-2006</title>
+<line x1="479.9" y1="199.2" x2="499.8" y2="199.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="479.9" cy="199.2" r="3.4" fill="#d03b3b"/>
+<rect x="496.7" y="196.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="202.8" font-size="10.5" fill="#898781">2005</text>
+<text x="44" y="202.8" font-size="10.5" fill="#52514e">UK Government</text>
+<line x1="232" y1="216.8" x2="912" y2="216.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2010-03 — UK Government / HS2 Ltd: HS1-HS2 link enabling through services from Birmingham, Manchester and Leeds to the continent — promised 2026 (with HS2 Phase 1)</title>
+<line x1="546.5" y1="216.8" x2="770.3" y2="216.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="546.5" cy="216.8" r="3.4" fill="#d03b3b"/>
+<rect x="767.1999999999999" y="213.70000000000002" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="220.3" font-size="10.5" fill="#898781">2010</text>
+<text x="44" y="220.3" font-size="10.5" fill="#52514e">UK Government</text>
+<line x1="232" y1="234.2" x2="912" y2="234.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2010-08 — Deutsche Bahn: ICE services London to Brussels, Cologne and Frankfurt — promised 2012</title>
+<line x1="552.2" y1="234.2" x2="572.0" y2="234.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="552.2" cy="234.2" r="3.4" fill="#d03b3b"/>
+<rect x="568.9" y="231.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="237.8" font-size="10.5" fill="#898781">2010</text>
+<text x="44" y="237.8" font-size="10.5" fill="#52514e">Deutsche Bahn</text>
+<line x1="232" y1="251.8" x2="912" y2="251.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2010-10-07 — Eurostar: £700m e320 fleet order to open Geneva, Lyon, Amsterdam and Cologne — promised 2014</title>
+<line x1="555.0" y1="251.8" x2="600.3" y2="251.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="555.0" cy="251.8" r="3.4" fill="#d03b3b"/>
+<rect x="597.1999999999999" y="248.70000000000002" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="255.3" font-size="10.5" fill="#898781">2010</text>
+<text x="44" y="255.3" font-size="10.5" fill="#52514e">Eurostar</text>
+<line x1="232" y1="269.2" x2="912" y2="269.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2010-10-19 — Deutsche Bahn (Grube), with UK and German transport ministers: ICE 3 runs to St Pancras; 3 daily services each to Frankfurt and Amsterdam promised — promised 2013</title>
+<line x1="555.0" y1="269.2" x2="586.2" y2="269.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="555.0" cy="269.2" r="3.4" fill="#d03b3b"/>
+<rect x="583.1" y="266.09999999999997" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="272.9" font-size="10.5" fill="#898781">2010</text>
+<text x="44" y="272.9" font-size="10.5" fill="#52514e">Deutsche Bahn</text>
+<line x1="232" y1="286.8" x2="912" y2="286.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2012-11 — Deutsche Bahn: London-Frankfurt ICE postponed — promised 2016 at the earliest</title>
+<line x1="584.8" y1="286.8" x2="628.7" y2="286.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="584.8" cy="286.8" r="3.4" fill="#d03b3b"/>
+<rect x="625.6" y="283.7" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="290.4" font-size="10.5" fill="#898781">2012</text>
+<text x="44" y="290.4" font-size="10.5" fill="#52514e">Deutsche Bahn</text>
+<line x1="232" y1="304.2" x2="912" y2="304.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2013-09-27 — Eurostar / NS / Dutch government: Direct London-Amsterdam, 2 trains a day — promised December 2016</title>
+<line x1="596.1" y1="304.2" x2="641.4" y2="304.2" stroke="#0ca30c" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="596.1" cy="304.2" r="3.4" fill="#0ca30c"/>
+<circle cx="641.4" cy="304.2" r="3.4" fill="#0ca30c"/>
+</g>
+<text x="8" y="307.9" font-size="10.5" fill="#898781">2013</text>
+<text x="44" y="307.9" font-size="10.5" fill="#52514e">Eurostar</text>
+<line x1="232" y1="321.8" x2="912" y2="321.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2014-02-19 — Deutsche Bahn (Andreas Busemann): London plan postponed indefinitely — promised no date; &quot;&quot;not before end of the decade&quot;&quot;</title>
+<line x1="601.7" y1="321.8" x2="657.0" y2="321.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="601.7" cy="321.8" r="3.4" fill="#d03b3b"/>
+<rect x="653.9" y="318.7" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="325.4" font-size="10.5" fill="#898781">2014</text>
+<text x="44" y="325.4" font-size="10.5" fill="#52514e">Deutsche Bahn</text>
+<line x1="232" y1="339.2" x2="912" y2="339.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2017-04 — Deutsche Bahn: &quot;In the medium-term DB is still interested in operating an ICE train service from Germany to London&quot; — promised no date given</title>
+<line x1="647.1" y1="339.2" x2="671.2" y2="339.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="647.1" cy="339.2" r="3.4" fill="#d03b3b"/>
+<rect x="668.1" y="336.09999999999997" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="342.9" font-size="10.5" fill="#898781">2017</text>
+<text x="44" y="342.9" font-size="10.5" fill="#52514e">Deutsche Bahn</text>
+<line x1="232" y1="356.8" x2="912" y2="356.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2018-06 — Eurostar / SNCF: Direct London-Bordeaux — promised 2022</title>
+<line x1="664.1" y1="356.8" x2="713.7" y2="356.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="664.1" cy="356.8" r="3.4" fill="#d03b3b"/>
+<rect x="710.6" y="353.7" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="360.4" font-size="10.5" fill="#898781">2018</text>
+<text x="44" y="360.4" font-size="10.5" fill="#52514e">Eurostar</text>
+<line x1="232" y1="374.2" x2="912" y2="374.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2020-07-01 — Eurostar: London-Lyon-Avignon-Marseille suspended, with a stated return — promised 2022</title>
+<line x1="692.4" y1="374.2" x2="713.7" y2="374.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="692.4" cy="374.2" r="3.4" fill="#d03b3b"/>
+<rect x="710.6" y="371.09999999999997" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="377.9" font-size="10.5" fill="#898781">2020</text>
+<text x="44" y="377.9" font-size="10.5" fill="#52514e">Eurostar</text>
+<line x1="232" y1="391.8" x2="912" y2="391.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2021-04 — European Sleeper: Brussels-Amsterdam-Berlin sleeper marketed as extending to London — promised 2022 (network); London undated</title>
+<line x1="703.7" y1="391.8" x2="713.7" y2="391.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="703.7" cy="391.8" r="3.4" fill="#d03b3b"/>
+<rect x="710.6" y="388.7" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="395.4" font-size="10.5" fill="#898781">2021</text>
+<text x="44" y="395.4" font-size="10.5" fill="#52514e">European Sleeper</text>
+<line x1="232" y1="409.2" x2="912" y2="409.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2021-06 — Midnight Trains: &quot;Hotel on rails&quot; network including a Paris-Edinburgh route through the tunnel — promised 2024</title>
+<line x1="706.6" y1="409.2" x2="742.0" y2="409.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="706.6" cy="409.2" r="3.4" fill="#d03b3b"/>
+<rect x="738.9" y="406.09999999999997" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="412.9" font-size="10.5" fill="#898781">2021</text>
+<text x="44" y="412.9" font-size="10.5" fill="#52514e">Midnight Trains</text>
+<line x1="232" y1="426.8" x2="912" y2="426.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2021-09 — Eurostar: Ashford and Ebbsfleet International reopening — promised 2023 at the earliest</title>
+<line x1="709.4" y1="426.8" x2="727.8" y2="426.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="709.4" cy="426.8" r="3.4" fill="#d03b3b"/>
+<rect x="724.6999999999999" y="423.7" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="430.4" font-size="10.5" fill="#898781">2021</text>
+<text x="44" y="430.4" font-size="10.5" fill="#52514e">Eurostar</text>
+<line x1="232" y1="444.2" x2="912" y2="444.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2021-10-26 — Renfe: Paris-London services in competition with Eurostar — promised none stated; Getlink said 2026</title>
+<line x1="710.8" y1="444.2" x2="770.3" y2="444.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="710.8" cy="444.2" r="3.4" fill="#d03b3b"/>
+<rect x="767.1999999999999" y="441.09999999999997" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="447.9" font-size="10.5" fill="#898781">2021</text>
+<text x="44" y="447.9" font-size="10.5" fill="#52514e">Renfe</text>
+<line x1="232" y1="461.8" x2="912" y2="461.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2022-03-18 — Getlink (Jacques Gounon): Offers to buy high-speed trains and lease them to any new operator — promised 2026</title>
+<line x1="716.5" y1="461.8" x2="770.3" y2="461.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="716.5" cy="461.8" r="3.4" fill="#d03b3b"/>
+<rect x="767.1999999999999" y="458.7" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="465.4" font-size="10.5" fill="#898781">2022</text>
+<text x="44" y="465.4" font-size="10.5" fill="#52514e">Getlink</text>
+<line x1="232" y1="479.2" x2="912" y2="479.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2022-08-30 — Eurostar: London-Disneyland Paris withdrawn, with options to be revisited — promised 2024</title>
+<line x1="723.6" y1="479.2" x2="742.0" y2="479.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="723.6" cy="479.2" r="3.4" fill="#d03b3b"/>
+<rect x="738.9" y="476.09999999999997" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="482.9" font-size="10.5" fill="#898781">2022</text>
+<text x="44" y="482.9" font-size="10.5" fill="#52514e">Eurostar</text>
+<line x1="232" y1="496.8" x2="912" y2="496.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2023-01-23 — HS1 Ltd (Dyan Crowther): London-Bordeaux revived — promised 2026</title>
+<line x1="729.2" y1="496.8" x2="770.3" y2="496.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="729.2" cy="496.8" r="3.4" fill="#d03b3b"/>
+<rect x="767.1999999999999" y="493.7" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="500.4" font-size="10.5" fill="#898781">2023</text>
+<text x="44" y="500.4" font-size="10.5" fill="#52514e">HS1 Ltd</text>
+<line x1="232" y1="514.2" x2="912" y2="514.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2023-07 — Network Rail: £10m gauge clearance Folkestone-Ashford-Wembley to admit continental freight — promised none stated</title>
+<line x1="734.9" y1="514.2" x2="770.3" y2="514.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="734.9" cy="514.2" r="3.4" fill="#d03b3b"/>
+<rect x="767.1999999999999" y="511.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="517.9" font-size="10.5" fill="#898781">2023</text>
+<text x="44" y="517.9" font-size="10.5" fill="#52514e">Network Rail</text>
+<line x1="232" y1="531.8" x2="912" y2="531.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2023-07-28 — Mobico / Cosmen family consortium: Paris-London Eurostar rival — promised 2025</title>
+<line x1="736.3" y1="531.8" x2="756.2" y2="531.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="736.3" cy="531.8" r="3.4" fill="#d03b3b"/>
+<rect x="753.1" y="528.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="535.4" font-size="10.5" fill="#898781">2023</text>
+<text x="44" y="535.4" font-size="10.5" fill="#52514e">Mobico</text>
+<line x1="232" y1="549.2" x2="912" y2="549.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2023-10-11 — Evolyn: Non-stop Paris-London, 12 Alstom trainsets, c.£1bn — promised 2025 (full fleet 2026)</title>
+<line x1="739.2" y1="549.2" x2="756.2" y2="549.2" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="739.2" cy="549.2" r="3.4" fill="#d03b3b"/>
+<rect x="753.1" y="546.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="552.9" font-size="10.5" fill="#898781">2023</text>
+<text x="44" y="552.9" font-size="10.5" fill="#52514e">Evolyn</text>
+<line x1="232" y1="566.8" x2="912" y2="566.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2023-11-14 — Heuro: 15 daily Amsterdam-London services plus Amsterdam-Paris — promised 2027-2028</title>
+<line x1="740.6" y1="566.8" x2="791.6" y2="566.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="740.6" cy="566.8" r="3.4" fill="#d03b3b"/>
+<rect x="788.5" y="563.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="570.4" font-size="10.5" fill="#898781">2023</text>
+<text x="44" y="570.4" font-size="10.5" fill="#52514e">Heuro</text>
+<line x1="232" y1="584.2" x2="912" y2="584.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2023-12-14 — Getlink: Doubling of direct high-speed services from the UK — promised within 10 years (c.2033)</title>
+<line x1="741.3" y1="584.2" x2="869.5" y2="584.2" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="741.3" cy="584.2" r="3.4" fill="#52514e"/>
+<rect x="866.4" y="581.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="587.9" font-size="10.5" fill="#898781">2023</text>
+<text x="44" y="587.9" font-size="10.5" fill="#52514e">Getlink</text>
+<line x1="232" y1="601.8" x2="912" y2="601.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2024-10-23 — Virgin Trains Europe: ORR application for Temple Mills depot capacity; up to 40 daily services to Paris, Brussels, Amsterdam — promised 2030</title>
+<line x1="753.3" y1="601.8" x2="827.0" y2="601.8" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="753.3" cy="601.8" r="3.4" fill="#52514e"/>
+<rect x="823.9" y="598.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="605.4" font-size="10.5" fill="#898781">2024</text>
+<text x="44" y="605.4" font-size="10.5" fill="#52514e">Virgin Trains Europe</text>
+<line x1="232" y1="619.2" x2="912" y2="619.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-03-09 — Virgin Group: £700m funding round to launch London-Paris and Brussels — promised 2029</title>
+<line x1="759.0" y1="619.2" x2="812.8" y2="619.2" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="759.0" cy="619.2" r="3.4" fill="#52514e"/>
+<rect x="809.6999999999999" y="616.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="622.9" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="622.9" font-size="10.5" fill="#52514e">Virgin Group</text>
+<line x1="232" y1="636.8" x2="912" y2="636.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-03-24 — Gemini Trains (Lord Berkeley / Adrian Quine): Stratford International and Ebbsfleet to Paris, Brussels, later Cologne; Uber co-branding — promised 2029</title>
+<line x1="759.0" y1="636.8" x2="812.8" y2="636.8" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="759.0" cy="636.8" r="3.4" fill="#52514e"/>
+<rect x="809.6999999999999" y="633.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="640.4" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="640.4" font-size="10.5" fill="#52514e">Gemini Trains</text>
+<line x1="232" y1="654.2" x2="912" y2="654.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-04-08 — FS Italiane / Trenitalia (with Evolyn): €1bn Frecciarossa-branded Paris-London service — promised 2029</title>
+<line x1="760.4" y1="654.2" x2="812.8" y2="654.2" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="760.4" cy="654.2" r="3.4" fill="#52514e"/>
+<rect x="809.6999999999999" y="651.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="657.9" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="657.9" font-size="10.5" fill="#52514e">FS Italiane</text>
+<line x1="232" y1="671.8" x2="912" y2="671.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-06-10 — Eurostar (Gwendoline Cazenave): London-Frankfurt, London-Geneva, Amsterdam/Brussels-Geneva; up to 50 new trains — promised early 2030s</title>
+<line x1="761.8" y1="671.8" x2="841.2" y2="671.8" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="761.8" cy="671.8" r="3.4" fill="#52514e"/>
+<rect x="838.1" y="668.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="675.4" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="675.4" font-size="10.5" fill="#52514e">Eurostar</text>
+<line x1="232" y1="689.2" x2="912" y2="689.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-07-17 — UK and German governments (Kensington Treaty): Taskforce on direct London-Berlin/Cologne/Frankfurt rail — promised within the next decade (c.2035)</title>
+<line x1="763.2" y1="689.2" x2="897.8" y2="689.2" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="763.2" cy="689.2" r="3.4" fill="#52514e"/>
+<rect x="894.6999999999999" y="686.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="692.9" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="692.9" font-size="10.5" fill="#52514e">UK and German governments</text>
+<line x1="232" y1="706.8" x2="912" y2="706.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-10-22 — Eurostar / Alstom: €2bn &quot;Celestia&quot; order, 30 double-deck trains firm + 20 options — promised first service May 2031</title>
+<line x1="767.5" y1="706.8" x2="846.8" y2="706.8" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="767.5" cy="706.8" r="3.4" fill="#52514e"/>
+<rect x="843.6999999999999" y="703.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="710.4" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="710.4" font-size="10.5" fill="#52514e">Eurostar</text>
+<line x1="232" y1="724.2" x2="912" y2="724.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-10-30 — Office of Rail and Road: Temple Mills depot capacity awarded to Virgin Trains alone; Evolyn, Gemini and Trenitalia rejected — promised Virgin services from 2030</title>
+<line x1="767.5" y1="724.2" x2="827.0" y2="724.2" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="767.5" cy="724.2" r="3.4" fill="#52514e"/>
+<rect x="823.9" y="721.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="727.9" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="727.9" font-size="10.5" fill="#52514e">Office of Rail and Road</text>
+<line x1="232" y1="741.8" x2="912" y2="741.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-11-21 — Getlink: Barking international freight terminal and a direct Lille-London intermodal service — promised abandoned</title>
+<line x1="768.9" y1="741.8" x2="772.5" y2="741.8" stroke="#d03b3b" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="768.9" cy="741.8" r="3.4" fill="#d03b3b"/>
+<rect x="769.4" y="738.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#d03b3b" stroke-width="1.6"/>
+</g>
+<text x="8" y="745.4" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="745.4" font-size="10.5" fill="#52514e">Getlink</text>
+<line x1="232" y1="759.2" x2="912" y2="759.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-12-04 — Eurostar and Deutsche Bahn (MoU): Direct London-Cologne (c.4h) and London-Frankfurt (just over 5h) — promised early 2030s</title>
+<line x1="768.9" y1="759.2" x2="848.2" y2="759.2" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="768.9" cy="759.2" r="3.4" fill="#52514e"/>
+<rect x="845.1" y="756.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="762.9" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="762.9" font-size="10.5" fill="#52514e">Eurostar and Deutsche Bahn</text>
+<line x1="232" y1="776.8" x2="912" y2="776.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2025-12-31 — FS Italiane / Trenitalia France / Certares: €1bn joint venture, 10 daily Paris-London returns — promised 2029</title>
+<line x1="770.2" y1="776.8" x2="812.8" y2="776.8" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="770.2" cy="776.8" r="3.4" fill="#52514e"/>
+<rect x="809.6999999999999" y="773.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="780.4" font-size="10.5" fill="#898781">2025</text>
+<text x="44" y="780.4" font-size="10.5" fill="#52514e">FS Italiane</text>
+<line x1="232" y1="794.2" x2="912" y2="794.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2026-02-25 — UK Department for Transport: Barking Eurohub: £15m, three intermodal services a day from Europe — promised none stated</title>
+<line x1="771.7" y1="794.2" x2="812.8" y2="794.2" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="771.7" cy="794.2" r="3.4" fill="#52514e"/>
+<rect x="809.6999999999999" y="791.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="797.9" font-size="10.5" fill="#898781">2026</text>
+<text x="44" y="797.9" font-size="10.5" fill="#52514e">UK Department for Transport</text>
+<line x1="232" y1="811.8" x2="912" y2="811.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2026-05-11 — Eurostar, SBB and SNCF (MoU): Zurich, Basel and Geneva to London — promised 2030s at the earliest</title>
+<line x1="776.0" y1="811.8" x2="869.5" y2="811.8" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="776.0" cy="811.8" r="3.4" fill="#52514e"/>
+<rect x="866.4" y="808.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="815.4" font-size="10.5" fill="#898781">2026</text>
+<text x="44" y="815.4" font-size="10.5" fill="#52514e">Eurostar, SBB and SNCF</text>
+<line x1="232" y1="829.2" x2="912" y2="829.2" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2026-08-04 — Scottish Government / SNP: Caledonian Sleeper extended through the tunnel to mainland Europe — promised none; feasibility study due late 2026</title>
+<line x1="778.8" y1="829.2" x2="855.3" y2="829.2" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="778.8" cy="829.2" r="3.4" fill="#52514e"/>
+<rect x="852.1999999999999" y="826.1" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="832.9" font-size="10.5" fill="#898781">2026</text>
+<text x="44" y="832.9" font-size="10.5" fill="#52514e">Scottish Government</text>
+<line x1="232" y1="846.8" x2="912" y2="846.8" stroke="#e1e0d9" stroke-width="1" opacity="0.45"/>
+<g><title>2026-08-13 — Office of Rail and Road / Virgin Trains: Track access pre-approved: up to 20 daily returns to Paris, Brussels and Amsterdam — promised 1 October 2030</title>
+<line x1="778.8" y1="846.8" x2="837.6" y2="846.8" stroke="#52514e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="778.8" cy="846.8" r="3.4" fill="#52514e"/>
+<rect x="834.5" y="843.6999999999999" width="6.2" height="6.2" fill="#fcfcfb" stroke="#52514e" stroke-width="1.6"/>
+</g>
+<text x="8" y="850.4" font-size="10.5" fill="#898781">2026</text>
+<text x="44" y="850.4" font-size="10.5" fill="#52514e">Office of Rail and Road</text>
+</svg>

@@ -1,0 +1,15 @@
+title: "The trains that never came"
+description: "Every announced new rail service through the Channel Tunnel, 1989–2026, and the launch date each one promised."
+github_username: rmartin7
+
+# Jekyll needs kramdown's table support; both are GitHub Pages defaults.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - scripts/
+  - README.md
+  - Gemfile
+  - Gemfile.lock

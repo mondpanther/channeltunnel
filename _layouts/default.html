@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<meta property="og:title" content="{{ page.title | default: site.title }}">
+<meta property="og:description" content="{{ page.description | default: site.description }}">
+<meta property="og:type" content="article">
+<style>
+  :root{
+    color-scheme: light dark;
+    --surface:#fcfcfb; --plane:#f9f9f7;
+    --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e1e0d9; --rule:#c3c2b7;
+    --accent:#2a78d6;
+    --never:#d03b3b; --ran:#0ca30c; --pending:#52514e;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --surface:#1a1a19; --plane:#0d0d0d;
+      --ink:#fff; --ink2:#c3c2b7; --muted:#898781;
+      --grid:#2c2c2a; --rule:#383835;
+      --accent:#3987e5;
+      --never:#d03b3b; --ran:#0ca30c; --pending:#c3c2b7;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--plane); color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px; line-height:1.62;
+  }
+  .wrap{max-width:1180px; margin:0 auto; padding:56px 28px 96px}
+  h1{font-size:2.35rem; line-height:1.15; letter-spacing:-0.02em; margin:0 0 .6em; font-weight:700}
+  h2{font-size:1.5rem; letter-spacing:-0.01em; margin:2.6em 0 .7em; font-weight:650;
+     padding-top:1.4em; border-top:1px solid var(--grid)}
+  h3{font-size:1.08rem; margin:2.2em 0 .8em; font-weight:650; color:var(--ink2);
+     text-transform:uppercase; letter-spacing:.06em}
+  p{margin:0 0 1.15em; max-width:74ch}
+  ul{max-width:74ch}
+  li{margin-bottom:.5em}
+  a{color:var(--accent); text-underline-offset:2px}
+  a:hover{text-decoration-thickness:2px}
+  hr{border:0; border-top:1px solid var(--grid); margin:3em 0}
+  hr + h2{border-top:0; padding-top:0; margin-top:0}
+  strong{font-weight:650}
+  figure{margin:2.4em 0; background:var(--surface); border:1px solid var(--grid);
+         border-radius:10px; padding:20px 20px 14px; overflow-x:auto}
+  figure img{max-width:100%; height:auto; display:block; margin:0 auto}
+  figcaption{margin-top:14px; font-size:.82rem; color:var(--muted); line-height:1.5}
+  table{
+    width:100%; border-collapse:collapse; margin:1.4em 0 2.4em;
+    font-size:.855rem; line-height:1.5; background:var(--surface);
+    border:1px solid var(--grid); border-radius:8px; overflow:hidden;
+  }
+  thead th{
+    text-align:left; font-weight:650; font-size:.74rem; text-transform:uppercase;
+    letter-spacing:.05em; color:var(--muted); padding:11px 12px;
+    border-bottom:1px solid var(--rule); white-space:nowrap; vertical-align:bottom;
+  }
+  td{padding:12px; border-top:1px solid var(--grid); vertical-align:top; color:var(--ink2)}
+  tbody tr:first-child td{border-top:0}
+  /* 1 announced · 2 who · 3 what · 4 promised · 5 status glyph · 6 outcome */
+  td:nth-child(1){white-space:nowrap; color:var(--muted); font-variant-numeric:tabular-nums; width:1%}
+  td:nth-child(2){color:var(--ink); font-weight:550; min-width:11ch}
+  td:nth-child(4){white-space:nowrap; color:var(--ink); width:1%}
+  td:nth-child(5){text-align:center; font-size:1.05rem; width:1%; padding-left:4px; padding-right:4px}
+  .table-scroll{overflow-x:auto}
+  code{font-size:.9em; background:var(--grid); padding:.12em .35em; border-radius:3px}
+  em{color:var(--ink)}
+  .subtle{color:var(--muted); font-size:.9rem}
+  @media (max-width:860px){
+    body{font-size:16px}
+    .wrap{padding:32px 16px 64px}
+    h1{font-size:1.85rem}
+    table{font-size:.8rem; display:block; overflow-x:auto; white-space:normal}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+{{ content }}
+<hr>
+<p class="subtle">
+Source data and page source: <a href="https://github.com/{{ site.github_username }}/channeltunnel">github.com/{{ site.github_username }}/channeltunnel</a>.
+Machine-readable list: <a href="data/announcements.csv">announcements.csv</a>.
+</p>
+</div>
+</body>
+</html>
